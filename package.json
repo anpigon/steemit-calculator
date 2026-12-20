@@ -6,7 +6,7 @@
   "author": "anpigon <markan82@gmail.com>",
   "license": "MIT",
   "dependencies": {
-    "gh-pages": "^2.1.1"
+    "gh-pages": "^5.0.0"
   },
   "scripts": {
     "deploy": "gh-pages -d ."
